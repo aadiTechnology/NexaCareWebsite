@@ -1,6 +1,7 @@
 # Nexa Secure Technologies website
 
-A single static page (`index.html`) served by nginx.
+A static page (`index.html`, images in `assets/`) served by nginx (`nginx.conf`).
+Only `nexasecuretechnologies.com` may be indexed; every other host sends `noindex`.
 
 | Environment | Branch    | Coolify app                |
 |-------------|-----------|----------------------------|
